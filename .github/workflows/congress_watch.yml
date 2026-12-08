@@ -12,6 +12,11 @@ on:
         required: false
         default: ""
         type: string
+      catchup_days:
+        description: "Re-read the last N days of filings WITHOUT wiping the sheet (to fill a gap after an outage). Empty = automatic."
+        required: false
+        default: ""
+        type: string
       max_vision:
         description: "Max new scanned filings read with Claude during a backfill (cost control)"
         required: false
@@ -109,11 +114,24 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MAX_VISION: ${{ inputs.max_vision }}
           BACKFILL_SINCE: ${{ inputs.backfill_since }}
+          CATCHUP_DAYS: ${{ inputs.catchup_days }}
         run: |
           if [ -n "$BACKFILL_SINCE" ]; then
             python3 collectors/collect_congress_ptr.py --since "$BACKFILL_SINCE" --max-filings 5000 --delay 0.2 --max-vision "${MAX_VISION:-5}"
           else
-            python3 collectors/collect_congress_ptr.py --days 7
+            # Normally 7 days. After an outage (no successful sheet load for a while) widen the
+            # window automatically so nothing filed during the outage is lost (max 60 days).
+            # The loader deduplicates, so re-reading filings is harmless.
+            DAYS=7
+            LAST_OK=$(cat data/reference/last_load_ok 2>/dev/null || true)
+            if [ -n "$LAST_OK" ]; then
+              GAP=$(( ( $(date -u +%s) - $(date -u -d "$LAST_OK" +%s) ) / 86400 + 2 ))
+              [ "$GAP" -gt "$DAYS" ] && DAYS=$GAP
+            fi
+            [ -n "$CATCHUP_DAYS" ] && DAYS=$CATCHUP_DAYS
+            [ "$DAYS" -gt 60 ] && DAYS=60
+            echo "Lookback window: $DAYS days"
+            python3 collectors/collect_congress_ptr.py --days "$DAYS"
           fi
 
       - name: Load Congress PTR into Google Sheets
@@ -128,6 +146,7 @@ jobs:
           else
             python3 loaders/load_congress_ptr_csv_to_sheets.py
           fi
+          date -u +%F > data/reference/last_load_ok
 
       - name: Sheet health report
         continue-on-error: true
