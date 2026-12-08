@@ -22,7 +22,9 @@ def open_sheet():
         raise ValueError("GOOGLE_SHEETS_ID not found in environment")
 
     creds = Credentials.from_service_account_file(CREDENTIALS_FILE, scopes=SCOPES)
-    client = gspread.authorize(creds)
+    # BackOffHTTPClient waits and retries on Google's per-minute quota errors (429)
+    # instead of failing the whole run.
+    client = gspread.authorize(creds, http_client=gspread.BackOffHTTPClient)
     return client.open_by_key(sheets_id)
 
 
