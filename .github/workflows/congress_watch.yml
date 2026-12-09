@@ -47,12 +47,12 @@ on:
           - "false"
           - "true"
   schedule:
-    - cron: "23 */2 * * *"
+    - cron: "11 */2 * * *"
     # Extra morning runs. GitHub often delays or drops scheduled runs, so the
     # heartbeat and weekly report are decided from state by scripts/schedule_gate.py
     # on whichever scheduled run comes first, not by matching these cron strings.
     - cron: "17 6 * * 1"
-    - cron: "37 6 * * *"
+    - cron: "41 6 * * *"
 
 permissions:
   contents: write

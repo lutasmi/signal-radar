@@ -12,7 +12,7 @@ on:
           - "false"
           - "true"
   schedule:
-    - cron: "15 7 * * *"
+    - cron: "13 7 * * *"
 
 permissions:
   contents: read
