@@ -1,25 +1,25 @@
-# Congress tracker · informe semanal 2026-12-10
+# Congress tracker · informe semanal 2026-12-14
 
 ## Carteras réplica vs S&P 500
 
 | Cartera | Desde | Total | S&P 500 | 30 días | S&P 500 30d | Abiertas |
 |---|---|---|---|---|---|---|
-| Trumpito ETF (compras en sectores de su comité) | 2024-01-08 | 93.99% | 57.7% | -4.04% | -3.71% | 156 |
-| Réplica Pelosi | 2024-02-26 | 83.99% | 47.92% | 8.4% | -3.71% | 19 |
-| Todo el Congreso (referencia) | 2024-01-04 | 43.65% | 60.18% | -3.48% | -3.71% | 1872 |
+| Trumpito ETF (compras en sectores de su comité) | 2024-01-08 | 87.3% | 52.65% | -7.62% | -7.01% | 156 |
+| Réplica Pelosi | 2024-02-26 | 78.77% | 43.18% | 4.93% | -7.01% | 19 |
+| Todo el Congreso (referencia) | 2024-01-04 | 38.81% | 55.04% | -6.55% | -7.01% | 1866 |
 
 ## Grupos de compras vs S&P 500 (exceso medio)
 
 | Grupo | n (90d) | 30d | 90d | aciertos 90d | 180d | movimiento previo |
 |---|---|---|---|---|---|---|
-| Todas las compras del Congreso | 6507 | 0.35 | -0.27 | 44.51 | -0.93 | -0.67 |
-| Compras SIN relación con su comité | 5872 | 0.31 | -0.53 | 43.77 | -1.53 | -0.88 |
-| Compras en sectores de su comité (conflicto) | 635 | 0.74 | 2.2 | 51.34 | 4.19 | 1.32 |
-| Conflicto + preside/ranking del comité | 188 | -0.54 | 0.26 | 45.74 | 0.62 | -1.6 |
-| Conflicto + importe >= 50.001 $ | 29 | 1.9 | 5.81 | 48.28 | 10.46 | 1.09 |
-| Compras declaradas tarde (> 45 días) | 1828 | 0.63 | -1.82 | 40.86 | 0.13 | -1.75 |
-| Compras de opciones | 64 | 1.68 | -0.43 | 53.12 | -0.1 | -2.11 |
-| Compras >= 250.001 $ | 45 | 1.89 | -2.41 | 44.44 | 3.26 | 0.93 |
+| Todas las compras del Congreso | 6552 | 0.38 | -0.25 | 44.54 | -0.93 | -0.67 |
+| Compras SIN relación con su comité | 5913 | 0.34 | -0.5 | 43.84 | -1.52 | -0.88 |
+| Compras en sectores de su comité (conflicto) | 639 | 0.74 | 2.13 | 51.02 | 4.21 | 1.31 |
+| Conflicto + preside/ranking del comité | 190 | -0.54 | 0.2 | 45.26 | 0.73 | -1.6 |
+| Conflicto + importe >= 50.001 $ | 31 | 1.9 | 5.1 | 45.16 | 10.46 | 1.09 |
+| Compras declaradas tarde (> 45 días) | 1828 | 0.63 | -1.82 | 40.81 | 0.13 | -1.76 |
+| Compras de opciones | 66 | 1.68 | -0.58 | 51.52 | -0.1 | -2.13 |
+| Compras >= 250.001 $ | 47 | 1.89 | -2.53 | 42.55 | 3.26 | 0.93 |
 
 ## Lista de vigilancia (11)
 
@@ -37,23 +37,26 @@
 
 ## Mayores posiciones de la cartera principal
 
-- MSFT 13.46% — Harriet M. Hageman; Jared Moskowitz; John Fetterman; Josh Gottheimer; Katie Boyd
-- AAPL 8.35% — Ed Case; Katie Boyd Britt; Michael A. Rulli
-- JNJ 4.49% — Alan Armstrong; Lloyd Doggett
-- PANW 3.58% — Jared Moskowitz; Josh Gottheimer
-- UNH 3.55% — Alan Armstrong; John Boozman; Julia Letlow; Katie Boyd Britt
-- ABBV 3.38% — Alan Armstrong; Julia Letlow
-- CVX 3.07% — Harriet M. Hageman; John Boozman; Tim Walberg
-- AZN 3.01% — Alan Armstrong; Julia Letlow
-- MU 2.89% — Dan Newhouse; Harriet M. Hageman; John Fetterman; Josh Gottheimer; Michael A. Ru
-- NVDA 2.24% — Harriet M. Hageman; Katie Boyd Britt; Rand Paul
-- PLTR 2.19% — Gilbert Ray Cisneros, Jr.; Harriet M. Hageman; John Boozman; Michael A. Rulli
-- MOG.A 2.15% — Gilbert Ray Cisneros, Jr.
-- TSM 2.07% — Harriet M. Hageman; Rick W. Allen
+- MSFT 13.23% — Harriet M. Hageman; Jared Moskowitz; John Fetterman; Josh Gottheimer; Katie Boyd
+- AAPL 8.19% — Ed Case; Katie Boyd Britt; Michael A. Rulli
+- JNJ 4.56% — Alan Armstrong; Lloyd Doggett
+- PANW 3.54% — Jared Moskowitz; Josh Gottheimer
+- ABBV 3.47% — Alan Armstrong; Julia Letlow
+- UNH 3.46% — Alan Armstrong; John Boozman; Julia Letlow; Katie Boyd Britt
+- MU 3.11% — Dan Newhouse; Harriet M. Hageman; John Fetterman; Josh Gottheimer; Michael A. Ru
+- AZN 3.02% — Alan Armstrong; Julia Letlow
+- CVX 2.95% — Harriet M. Hageman; John Boozman; Tim Walberg
+- NVDA 2.2% — Harriet M. Hageman; Katie Boyd Britt; Rand Paul
+- MOG.A 2.16% — Gilbert Ray Cisneros, Jr.
+- PLTR 2.14% — Gilbert Ray Cisneros, Jr.; Harriet M. Hageman; John Boozman; Michael A. Rulli
+- META 2.08% — Dan Crenshaw; Jared Moskowitz; Michael A. Rulli
 - NVO 2.05% — Alan Armstrong; Scott Franklin
-- XOM 2.01% — John Boozman; Katie Boyd Britt; Tim Walberg
+- TSM 2.04% — Harriet M. Hageman; Rick W. Allen
 
-## Alertas del Congreso enviadas los últimos 7 días: 0
+## Alertas del Congreso enviadas los últimos 7 días: 3
 
+- 2026-12-10T02:57 · 20037940:MSFT · SENT:CLUSTER
+- 2026-12-10T02:57 · 20037974:MSFT · SENT:CLUSTER
+- 2026-12-12T03:19 · 9116437: · SENT:PAPEL
 
 _Simulación con datos públicos; no es una recomendación de inversión._
